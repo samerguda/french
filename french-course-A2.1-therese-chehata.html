@@ -1,99 +1,218 @@
-<div dir="rtl" style="
-    max-width:450px;
-    margin:20px auto;
-    background:#ffffff;
-    border-radius:18px;
-    box-shadow:0 4px 20px #00000020;
-    overflow:hidden;
-    font-family:Arial,sans-serif;
-    color:#333;">
 
-    <div style="
-        background:#6264A7;
-        color:white;
-        padding:25px;
-        text-align:center;">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <h1>🇫🇷 join the class Français A2.1</h1>
+<style>
+.fr-course,
+.fr-course * {
+    box-sizing: border-box;
+}
+
+.fr-course {
+    width: 100%;
+    max-width: 650px;
+    min-width: 0;
+    margin: 15px auto;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #263248;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px #00000015;
+    overflow: hidden;
+    direction: rtl;
+    overflow-wrap: anywhere;
+}
+
+.fr-header {
+    background: linear-gradient(135deg, #34378b, #6264a7);
+    color: white;
+    padding: 25px 12px;
+    text-align: center;
+}
+
+.fr-header h2 {
+    font-size: clamp(22px, 5vw, 32px);
+    margin: 0 0 10px;
+}
+
+.fr-header p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.fr-content {
+    padding: clamp(12px, 4vw, 24px);
+}
+
+.fr-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 220px), 1fr)
+    );
+    gap: 10px;
+}
+
+.fr-item {
+    min-width: 0;
+    background: #f3f5fa;
+    padding: 14px;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+
+.fr-label {
+    display: block;
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 5px;
+}
+
+.fr-value {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.fr-button {
+    display: block;
+    width: 100%;
+    background: #6264a7;
+    color: white !important;
+    padding: 16px 10px;
+    margin-top: 15px;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration: none !important;
+    font-size: clamp(16px, 4vw, 20px);
+    font-weight: bold;
+    line-height: 1.8;
+    transition: background 0.2s;
+}
+
+.fr-button:hover {
+    background: #45478c;
+}
+
+.fr-website {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #eef0ff;
+    color: #45478c;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.fr-footer {
+    padding: 15px 8px;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    background: #f8fafc;
+}
+
+@media (max-width: 480px) {
+    .fr-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .fr-course {
+        margin: 10px auto;
+        border-radius: 12px;
+    }
+
+    .fr-content {
+        padding: 12px;
+    }
+}
+</style>
+
+<div class="fr-course">
+
+    <div class="fr-header">
+        <h2>🇫🇷 Français A2.1</h2>
         <p>Institut Français d'Égypte</p>
-        <p>Session 2026 - 2027</p>
+        <p>Session 2026 – 2027</p>
     </div>
 
-    <div style="padding:25px;line-height:2;">
+    <div class="fr-content">
 
-        <p>👨‍🎓 <b>الطالب:</b> Samer Alsaadni</p>
+        <div class="fr-grid">
 
-        <p>👩‍🏫 <b>المدرسة:</b> Thérèse Chéhata</p>
+            <div class="fr-item">
+                <span class="fr-label">👨‍🎓 الطالب</span>
+                <span class="fr-value">Samer Alsaadni</span>
+            </div>
 
-        <p>📚 <b>المستوى:</b> A2.1</p>
+            <div class="fr-item">
+                <span class="fr-label">👩‍🏫 المدرسة</span>
+                <span class="fr-value">Thérèse Chéhata</span>
+            </div>
 
-        <p>📅 <b>الأيام:</b> الأحد والثلاثاء</p>
+            <div class="fr-item">
+                <span class="fr-label">📚 المستوى</span>
+                <span class="fr-value">A2.1</span>
+            </div>
 
-        <p>🇧🇪 <b>توقيت بلجيكا:</b> 18:00</p>
+            <div class="fr-item">
+                <span class="fr-label">📅 أيام الدراسة</span>
+                <span class="fr-value">الأحد والثلاثاء</span>
+            </div>
 
-        <p>🇪🇬 <b>توقيت مصر:</b> 19:00</p>
+            <div class="fr-item">
+                <span class="fr-label">🇧🇪 توقيت بلجيكا</span>
+                <span class="fr-value">18:00</span>
+            </div>
 
-        <p>🟢 <b>بداية الكورس:</b> 08/12/2026</p>
+            <div class="fr-item">
+                <span class="fr-label">🇪🇬 توقيت مصر</span>
+                <span class="fr-value">19:00</span>
+            </div>
 
-        <p>🏁 <b>نهاية الكورس:</b> 31/01/2027</p>
+            <div class="fr-item">
+                <span class="fr-label">🟢 بداية الكورس</span>
+                <span class="fr-value">08/12/2026</span>
+            </div>
 
-        <p>💻 <b>نظام الدراسة:</b> Online</p>
+            <div class="fr-item">
+                <span class="fr-label">🏁 نهاية الكورس</span>
+                <span class="fr-value">31/01/2027</span>
+            </div>
 
-        <p>🎥 <b>المنصة:</b> Microsoft Teams</p>
+            <div class="fr-item">
+                <span class="fr-label">💻 نظام الدراسة</span>
+                <span class="fr-value">Online</span>
+            </div>
 
-        <hr style="border:0;border-top:1px solid #ddd;">
+            <div class="fr-item">
+                <span class="fr-label">🎥 المنصة</span>
+                <span class="fr-value">Microsoft Teams</span>
+            </div>
 
-        <h3>🎯 أهداف الدراسة</h3>
+        </div>
 
-        <ul>
-            <li>تطوير المحادثة باللغة الفرنسية</li>
-            <li>تحسين الاستماع والنطق</li>
-            <li>تعلم القواعد والمفردات</li>
-            <li>الاستعداد لاستكمال مستوى A2</li>
-        </ul>
-
-        <a href="https://teams.microsoft.com/meet/3296693277472891?p=fJl0usMIJOVmoU8OBL"
+        <a class="fr-button"
+           href="https://teams.microsoft.com/meet/3296693277472891?p=fJl0usMIJOVmoU8OBL"
            target="_blank"
-           rel="noopener noreferrer"
-           style="
-           display:block;
-           background:#6264A7;
-           color:white;
-           padding:18px;
-           border-radius:12px;
-           text-align:center;
-           text-decoration:none;
-           font-size:20px;
-           font-weight:bold;">
-
-           🎥 دخول الحصة الآن
-           <br>
-           Rejoindre le cours
-        </a>
-
-        <a href="https://www.ifegypte.com/"
-           target="_blank"
-           style="
-           display:block;
-           background:#eeeeff;
-           color:#6264A7;
-           padding:12px;
-           margin-top:12px;
-           border-radius:10px;
-           text-align:center;
-           text-decoration:none;">
-
-           🌐 موقع المعهد الفرنسي
-        </a>
-
-        <p style="
-            text-align:center;
-            color:#777;
-            font-size:13px;">
-            Mon parcours en français 🇫🇷
+           rel="noopener noreferrer">
+            🎥 دخول الحصة الآن
             <br>
-            A1 → A2 → B1 → B2 → C1 → C2
-        </p>
+            Rejoindre le cours
+        </a>
+
+        <a class="fr-website"
+           href="https://www.ifegypte.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+            🌐 الموقع الرسمي للمعهد الفرنسي
+        </a>
 
     </div>
+
+    <div class="fr-footer">
+        Mon parcours en français 🇫🇷
+        <br><br>
+        A1 → A2 → B1 → B2 → C1 → C2
+    </div>
+
 </div>
